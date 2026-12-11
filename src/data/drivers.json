@@ -1,21 +1,33 @@
 {
   "schumacher": {
     "name": "Michael Schumacher",
-    "teams": ["benetton", "ferrari", "mercedes"],
+    "teams": [
+      "benetton",
+      "ferrari",
+      "mercedes"
+    ],
     "country": "germany",
     "retired": true,
     "championships": 7
   },
   "hamilton": {
     "name": "Lewis Hamilton",
-    "teams": ["mclaren", "mercedes"],
+    "teams": [
+      "mclaren",
+      "mercedes"
+    ],
     "country": "united_kingdom",
     "retired": false,
     "championships": 7
   },
   "fangio": {
     "name": "Juan Manuel Fangio",
-    "teams": ["alfaromeo", "maserati", "mercedes", "ferrari"],
+    "teams": [
+      "alfaromeo",
+      "maserati",
+      "mercedes",
+      "ferrari"
+    ],
     "last": "maserati",
     "country": "argentina",
     "retired": true,
@@ -23,37 +35,390 @@
   },
   "prost": {
     "name": "Alain Prost",
-    "teams": ["mclaren", "renault", "ferrari", "williams"],
+    "teams": [
+      "mclaren",
+      "renault",
+      "ferrari",
+      "williams"
+    ],
     "country": "france",
     "retired": true,
     "championships": 4
   },
   "vettel": {
     "name": "Sebastian Vettel",
-    "teams": ["bmw", "tororosso", "redbull", "ferrari", "astonmartin"],
+    "teams": [
+      "bmw",
+      "tororosso",
+      "redbull",
+      "ferrari",
+      "astonmartin"
+    ],
     "country": "germany",
     "retired": true,
     "championships": 4
   },
+  "verstappen": {
+    "name": "Max Verstappen",
+    "teams": [
+      "tororosso",
+      "redbull"
+    ],
+    "country": "netherlands",
+    "retired": false,
+    "championships": 4
+  },
   "brabham": {
     "name": "Jack Brabham",
-    "teams": ["cooper", "brabham"],
+    "teams": [
+      "cooper",
+      "brabham"
+    ],
     "country": "australia",
     "retired": true,
     "championships": 3
   },
   "stewart": {
     "name": "Jackie Stewart",
-    "teams": ["brm", "matra", "tyrrell"],
+    "teams": [
+      "brm",
+      "matra",
+      "tyrrell"
+    ],
     "country": "united_kingdom",
     "retired": true,
     "championships": 3
   },
   "lauda": {
     "name": "Niki Lauda",
-    "teams": ["march", "brm", "ferrari", "brabham", "mclaren"],
+    "teams": [
+      "march",
+      "brm",
+      "ferrari",
+      "brabham",
+      "mclaren"
+    ],
     "country": "austria",
     "retired": true,
     "championships": 3
+  },
+  "piquet": {
+    "name": "Nelson Piquet",
+    "teams": [
+      "ensign",
+      "brabham",
+      "williams",
+      "lotus",
+      "benetton"
+    ],
+    "country": "brazil",
+    "retired": true,
+    "championships": 3
+  },
+  "senna": {
+    "name": "Ayrton Senna",
+    "teams": [
+      "toleman",
+      "lotus",
+      "mclaren",
+      "williams"
+    ],
+    "country": "brazil",
+    "retired": true,
+    "championships": 3
+  },
+  "ascari": {
+    "name": "Alberto Ascari",
+    "teams": [
+      "ferrari",
+      "maserati",
+      "lancia"
+    ],
+    "country": "italy",
+    "retired": true,
+    "championships": 2
+  },
+  "grahamhill": {
+    "name": "Graham Hill",
+    "teams": [
+      "lotus",
+      "brm",
+      "brabham",
+      "hill"
+    ],
+    "country": "united_kingdom",
+    "retired": true,
+    "championships": 2
+  },
+  "clark": {
+    "name": "Jim Clark",
+    "teams": [
+      "lotus"
+    ],
+    "country": "united_kingdom",
+    "retired": true,
+    "championships": 2
+  },
+  "fittipaldi": {
+    "name": "Emerson Fittipaldi",
+    "teams": [
+      "lotus",
+      "mclaren",
+      "fittipaldi"
+    ],
+    "country": "brazil",
+    "retired": true,
+    "championships": 2
+  },
+  "hakkinen": {
+    "name": "Mika Häkkinen",
+    "teams": [
+      "lotus",
+      "mclaren"
+    ],
+    "country": "finland",
+    "retired": true,
+    "championships": 2
+  },
+  "alonso": {
+    "name": "Fernando Alonso",
+    "teams": [
+      "minardi",
+      "renault",
+      "mclaren",
+      "ferrari",
+      "alpine",
+      "astonmartin"
+    ],
+    "country": "spain",
+    "retired": false,
+    "championships": 2
+  },
+  "farina": {
+    "name": "Giuseppe Farina",
+    "teams": [
+      "alfaromeo",
+      "ferrari"
+    ],
+    "country": "italy",
+    "retired": true,
+    "championships": 1
+  },
+  "hawthorn": {
+    "name": "Mike Hawthorn",
+    "teams": [
+      "ferrari",
+      "vanwall",
+      "brm",
+      "maserati"
+    ],
+    "last": "ferrari",
+    "country": "united_kingdom",
+    "retired": true,
+    "championships": 1
+  },
+  "philhill": {
+    "name": "Phil Hill",
+    "teams": [
+      "ferrari",
+      "atsitaly",
+      "cooper"
+    ],
+    "country": "united_states",
+    "retired": true,
+    "championships": 1
+  },
+  "surtees": {
+    "name": "John Surtees",
+    "teams": [
+      "lotus",
+      "ferrari",
+      "cooper",
+      "honda",
+      "brm",
+      "surtees"
+    ],
+    "country": "united_kingdom",
+    "retired": true,
+    "championships": 1
+  },
+  "hulme": {
+    "name": "Denny Hulme",
+    "teams": [
+      "brabham",
+      "mclaren"
+    ],
+    "country": "new_zealand",
+    "retired": true,
+    "championships": 1
+  },
+  "rindt": {
+    "name": "Jochen Rindt",
+    "teams": [
+      "cooper",
+      "brabham",
+      "lotus"
+    ],
+    "country": "austria",
+    "retired": true,
+    "championships": 1
+  },
+  "hunt": {
+    "name": "James Hunt",
+    "teams": [
+      "hesketh",
+      "mclaren",
+      "wolf"
+    ],
+    "country": "united_kingdom",
+    "retired": true,
+    "championships": 1
+  },
+  "andretti": {
+    "name": "Mario Andretti",
+    "teams": [
+      "lotus",
+      "ferrari",
+      "parnelli",
+      "alfaromeo",
+      "williams"
+    ],
+    "last": "ferrari",
+    "country": "united_states",
+    "retired": true,
+    "championships": 1
+  },
+  "scheckter": {
+    "name": "Jody Scheckter",
+    "teams": [
+      "mclaren",
+      "tyrrell",
+      "wolf",
+      "ferrari"
+    ],
+    "country": "south_africa",
+    "retired": true,
+    "championships": 1
+  },
+  "jones": {
+    "name": "Alan Jones",
+    "teams": [
+      "hill",
+      "surtees",
+      "shadow",
+      "williams",
+      "arrows",
+      "haaslola"
+    ],
+    "country": "australia",
+    "retired": true,
+    "championships": 1
+  },
+  "kekerosberg": {
+    "name": "Keke Rosberg",
+    "teams": [
+      "theodore",
+      "ats",
+      "wolf",
+      "fittipaldi",
+      "williams",
+      "mclaren"
+    ],
+    "country": "finland",
+    "retired": true,
+    "championships": 1
+  },
+  "mansell": {
+    "name": "Nigel Mansell",
+    "teams": [
+      "lotus",
+      "williams",
+      "ferrari",
+      "mclaren"
+    ],
+    "country": "united_kingdom",
+    "retired": true,
+    "championships": 1
+  },
+  "damonhill": {
+    "name": "Damon Hill",
+    "teams": [
+      "brabham",
+      "williams",
+      "arrows",
+      "jordan"
+    ],
+    "country": "united_kingdom",
+    "retired": true,
+    "championships": 1
+  },
+  "villeneuve": {
+    "name": "Jacques Villeneuve",
+    "teams": [
+      "williams",
+      "bar",
+      "renault",
+      "sauber",
+      "bmw"
+    ],
+    "country": "canada",
+    "retired": true,
+    "championships": 1
+  },
+  "raikkonen": {
+    "name": "Kimi Räikkönen",
+    "teams": [
+      "sauber",
+      "mclaren",
+      "ferrari",
+      "lotus",
+      "alfaromeo"
+    ],
+    "country": "finland",
+    "retired": true,
+    "championships": 1
+  },
+  "button": {
+    "name": "Jenson Button",
+    "teams": [
+      "williams",
+      "benetton",
+      "renault",
+      "bar",
+      "honda",
+      "brawn",
+      "mclaren"
+    ],
+    "country": "united_kingdom",
+    "retired": true,
+    "championships": 1
+  },
+  "nicorosberg": {
+    "name": "Nico Rosberg",
+    "teams": [
+      "williams",
+      "mercedes"
+    ],
+    "country": "germany",
+    "retired": true,
+    "championships": 1
+  },
+  "norris": {
+    "name": "Lando Norris",
+    "teams": [
+      "mclaren"
+    ],
+    "country": "united_kingdom",
+    "retired": false,
+    "championships": 1
+  },
+  "antonelli": {
+    "name": "Andrea Kimi Antonelli",
+    "teams": [
+      "mercedes"
+    ],
+    "country": "italy",
+    "retired": false,
+    "championships": 1
   }
 }

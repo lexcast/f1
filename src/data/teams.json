@@ -124,5 +124,173 @@
     "country": "united_kingdom",
     "color1": "#f2773c",
     "color2": "#0002ed"
+  },
+  "lotus": {
+    "id": "lotus",
+    "title": "Team Lotus",
+    "country": "united_kingdom",
+    "color1": "#0b0b0b",
+    "color2": "#c9a227"
+  },
+  "lancia": {
+    "id": "lancia",
+    "title": "Scuderia Lancia",
+    "country": "italy",
+    "color1": "#c8102e",
+    "color2": "#1b3c8c"
+  },
+  "vanwall": {
+    "id": "vanwall",
+    "title": "Vanwall",
+    "country": "united_kingdom",
+    "color1": "#0b5233",
+    "color2": "#ffffff"
+  },
+  "atsitaly": {
+    "id": "atsitaly",
+    "title": "Automobili Turismo e Sport",
+    "country": "italy",
+    "color1": "#9e1b32",
+    "color2": "#f2f2f2"
+  },
+  "ats": {
+    "id": "ats",
+    "title": "ATS Racing Team",
+    "country": "germany",
+    "color1": "#fecb00",
+    "color2": "#d71920"
+  },
+  "honda": {
+    "id": "honda",
+    "title": "Honda Racing",
+    "country": "japan",
+    "color1": "#ffffff",
+    "color2": "#cc0000"
+  },
+  "surtees": {
+    "id": "surtees",
+    "title": "Team Surtees",
+    "country": "united_kingdom",
+    "color1": "#f4f4f4",
+    "color2": "#1d4f91"
+  },
+  "hill": {
+    "id": "hill",
+    "title": "Embassy Hill",
+    "country": "united_kingdom",
+    "color1": "#ffffff",
+    "color2": "#b4161b"
+  },
+  "fittipaldi": {
+    "id": "fittipaldi",
+    "title": "Fittipaldi Automotive",
+    "country": "brazil",
+    "color1": "#c9ced6",
+    "color2": "#12357c"
+  },
+  "hesketh": {
+    "id": "hesketh",
+    "title": "Hesketh Racing",
+    "country": "united_kingdom",
+    "color1": "#ffffff",
+    "color2": "#c8102e"
+  },
+  "wolf": {
+    "id": "wolf",
+    "title": "Walter Wolf Racing",
+    "country": "canada",
+    "color1": "#0b1c48",
+    "color2": "#d4af37"
+  },
+  "parnelli": {
+    "id": "parnelli",
+    "title": "Vel's Parnelli Jones Racing",
+    "country": "united_states",
+    "color1": "#d71920",
+    "color2": "#ffffff"
+  },
+  "shadow": {
+    "id": "shadow",
+    "title": "Shadow Racing Cars",
+    "country": "united_states",
+    "color1": "#111111",
+    "color2": "#ffffff"
+  },
+  "arrows": {
+    "id": "arrows",
+    "title": "Arrows Grand Prix",
+    "country": "united_kingdom",
+    "color1": "#f47b20",
+    "color2": "#111111"
+  },
+  "haaslola": {
+    "id": "haaslola",
+    "title": "Team Haas (USA)",
+    "country": "united_states",
+    "color1": "#ffffff",
+    "color2": "#1a3d8f"
+  },
+  "theodore": {
+    "id": "theodore",
+    "title": "Theodore Racing",
+    "country": "hong_kong",
+    "color1": "#ffffff",
+    "color2": "#e30613"
+  },
+  "ensign": {
+    "id": "ensign",
+    "title": "Ensign Racing",
+    "country": "united_kingdom",
+    "color1": "#1f3f8a",
+    "color2": "#ffffff"
+  },
+  "toleman": {
+    "id": "toleman",
+    "title": "Toleman Motorsport",
+    "country": "united_kingdom",
+    "color1": "#ffffff",
+    "color2": "#0055a5"
+  },
+  "jordan": {
+    "id": "jordan",
+    "title": "Jordan Grand Prix",
+    "country": "ireland",
+    "color1": "#f9d71c",
+    "color2": "#111111"
+  },
+  "bar": {
+    "id": "bar",
+    "title": "British American Racing",
+    "country": "united_kingdom",
+    "color1": "#ffffff",
+    "color2": "#d01f2a"
+  },
+  "sauber": {
+    "id": "sauber",
+    "title": "Sauber",
+    "country": "switzerland",
+    "color1": "#1f3d7a",
+    "color2": "#00a19b"
+  },
+  "brawn": {
+    "id": "brawn",
+    "title": "Brawn GP",
+    "country": "united_kingdom",
+    "color1": "#ffffff",
+    "color2": "#b5d700"
+  },
+  "minardi": {
+    "id": "minardi",
+    "title": "Minardi",
+    "country": "italy",
+    "color1": "#1a1a1a",
+    "color2": "#f5d000"
+  },
+  "alpine": {
+    "id": "alpine",
+    "title": "Alpine F1 Team",
+    "country": "france",
+    "color1": "#005ba9",
+    "color2": "#ff87bc"
   }
 }
