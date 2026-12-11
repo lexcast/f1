@@ -88,7 +88,8 @@ describe("App", () => {
     await user.click(
       within(filters).getByRole("button", { name: "Scuderia Ferrari" }),
     );
-    expect(cardNames()).not.toContain("Lewis Hamilton");
+    expect(cardNames()).toContain("Lewis Hamilton");
+    expect(cardNames()).not.toContain("Jackie Stewart");
     const lauda = screen.getByRole("article", { name: "Niki Lauda" });
     expect(
       within(lauda).getByAltText("Niki Lauda (Scuderia Ferrari)"),
