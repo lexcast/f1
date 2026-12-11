@@ -25,9 +25,9 @@ describe("App", () => {
     expect(cards()).toHaveLength(total);
     expect(screen.getByText(`${total} drivers`)).toBeInTheDocument();
     expect(cardNames().slice(0, 3)).toEqual([
-      "Jack Brabham",
-      "Juan Manuel Fangio",
-      "Lewis Hamilton",
+      "Fernando Alonso",
+      "Mario Andretti",
+      "Andrea Kimi Antonelli",
     ]);
   });
 
@@ -70,7 +70,11 @@ describe("App", () => {
     await user.click(
       within(nationality).getByRole("button", { name: "Germany" }),
     );
-    expect(cardNames()).toEqual(["Michael Schumacher", "Sebastian Vettel"]);
+    expect(cardNames()).toEqual([
+      "Nico Rosberg",
+      "Michael Schumacher",
+      "Sebastian Vettel",
+    ]);
 
     await user.click(
       screen.getByRole("button", { name: "Remove Germany filter" }),
@@ -84,7 +88,8 @@ describe("App", () => {
     await user.click(
       within(filters).getByRole("button", { name: "Scuderia Ferrari" }),
     );
-    expect(cardNames()).not.toContain("Lewis Hamilton");
+    expect(cardNames()).toContain("Lewis Hamilton");
+    expect(cardNames()).not.toContain("Jackie Stewart");
     const lauda = screen.getByRole("article", { name: "Niki Lauda" });
     expect(
       within(lauda).getByAltText("Niki Lauda (Scuderia Ferrari)"),
